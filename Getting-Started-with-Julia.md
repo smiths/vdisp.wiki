@@ -36,3 +36,18 @@ Arithmetic operations are just as you'd expect, with some interesting unary pref
 
 ## Strings and Chars
 The type `Char` in Julia is 32 bits and can represent any Unicode character in UTF-8 encoding. The type `String` in Julia represents a finite sequence of these Chars. Like Java, these Strings are immutable. String *slicing* and indexing works very similarly to Python - read more [here](https://docs.julialang.org/en/v1/manual/strings/#String-Basics). The key feature the Julia brings to the table is the concept of **triple-quoted string literals** which allow you to define a String over multiple lines of code - read more [here](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals). Julia of course supports *regular expressions*, the details of which can be found [here](https://docs.julialang.org/en/v1/manual/strings/#man-regex-literals).
+
+## Functions
+Functions in Julia can be defined through one of two main ways: 
+```
+function f(x, y)
+   x + y
+end
+
+f(x,y)=x+y
+```
+> Both function declarations are equivalent
+#
+The first is the conventional way, using the `function` keyword, and the second is a more compact form. Interestingly, function names can be any unicode character. `∑(x,y) = x + y` is valid syntax.
+
+You may explicitly type functions. For example, `function f(x, y)::Int64`. You may also explicitly type parameters. For example, `function f(x::Int64, y::Int64)`.  Anonymous functions are also possible through Lambda expressions, like `x -> x^2 + 2x - 1` - most commonly used when other functions take in functions as input (Julia has functional programming capabilities!). Arguments can be given default values and can be named just like in Python. Read more about the details of functions in Julia [here](https://docs.julialang.org/en/v1/manual/functions)
