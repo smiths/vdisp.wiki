@@ -8,8 +8,8 @@ Welcome to the VDisp wiki! For more information, checkout the project [README](h
 * [Issues we would like to return to](https://github.com/smiths/vdisp/wiki#issues-we-would-like-to-return-to)
 
 ## Getting Started with VDisp
-### Installing Julia (Terminal)
 VDisp is developed using the Julia programming language. Julia is a high-level, dynamic programming language developed specifically for applications in data science/machine learning. It was made to be as simple as Python while giving users the speed of a low level language such as C/C++.
+### Installing Julia (Terminal)
 #### Mac
 If you are on Mac and have `Homebrew`, you can simply enter the following command into your terminal:
 ```
