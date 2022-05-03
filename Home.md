@@ -2,7 +2,9 @@
 Welcome to the VDisp wiki! For more information, checkout the project [README](https://github.com/smiths/vdisp/blob/main/README.md) or continue reading our [introduction to VDisp](https://github.com/smiths/vdisp/wiki#what-is-vdisp) below.
 
 ## Table of Contents
-TODO
+* [Getting Started with Disp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
+* [What is Disp]()
+* [Issues we would like to return to]()
 
 ## Getting Started with VDisp
 ### Installing Julia
@@ -18,3 +20,6 @@ TODO
 
 ## What is VDisp
 VDisp is a software used to simulate 1D settlement ... TODO
+
+## Issues we would like to return to
+TODO
