@@ -13,7 +13,7 @@ If you are on Mac and have `Homebrew`, you can simply enter the following comman
 brew install julia
 ```
 > *Note*: There are *a lot* of dependencies
-### Building VDisp
+### Running your First Simulation Using VDisp
 TODO
 
 ## What is VDisp
