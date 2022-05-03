@@ -3,7 +3,7 @@ Welcome to the VDisp wiki! For more information, checkout the project [README](h
 
 ## Table of Contents
 * [Getting Started with Disp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
-* [What is Disp]()
+* [What is VDisp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
 * [Issues we would like to return to]()
 
 ## Getting Started with VDisp
