@@ -3,6 +3,7 @@ Welcome to the VDisp wiki! For more information, checkout the project [README](h
 
 ## Table of Contents
 * [Getting Started with Disp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
+* [What is Geotechnical Engineering]()
 * [What is VDisp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
 * [Issues we would like to return to](https://github.com/smiths/vdisp/wiki#issues-we-would-like-to-return-to)
 
@@ -17,6 +18,9 @@ brew install julia
 > *Note*: There are *a lot* of dependencies
 ### Running your First Simulation Using VDisp
 TODO
+
+## What is Geotechnical Engineering
+Geotechnical engineering is the study of soil behaviour under load force or soil-water interactions. For further readings, navigate to `vdisp/Resources` or follow [this link](https://github.com/smiths/vdisp/tree/main/Resources).
 
 ## What is VDisp
 VDisp is a software used to simulate 1D settlement ... TODO
