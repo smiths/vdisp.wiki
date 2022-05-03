@@ -26,3 +26,6 @@ Passing in command line arguments can be achieved just as easily:
 ```
 julia [filename] arg1 arg2 ...
 ``` 
+
+## Variables
+Like in Python, Julia allows for variables to be declared with implicit types. For example, `x = 5`, `y = "Hello, World!"`, `n = [1, 3, 4]` are all valid declarations. The basic integer and floating point types in Julia are `Int8`, `Int16`, `Int32`, `Int64`, `Int128`, `UInt8`, `UInt16`, `UInt32`, `UInt64`, `UInt128`, `Float16`, `Float32` and `Float64` where `Int` represents a signed integer, `UInt` represents an unsigned integer, `Float` represents a floating point number and the numbers after prefix represent their size in bits. For more info on variables in Julia, visit the [Getting Started](https://docs.julialang.org/en/v1/manual/integers-and-floating-point-numbers/) page in the Julia documentation.
