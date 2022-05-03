@@ -9,8 +9,9 @@ Why bother learning a whole new programming language when you are already very c
 TODO
 
 ## Great Resources
+Learning a new programming language can be tricky, but the following are great resources to aid in your process of learning Julia.
 * [Official Julia Getting Started Guide](https://docs.julialang.org/en/v1/manual/getting-started/)
-* [Julia Tutorial on Youtube](https://youtu.be/sE67bP2PnOo)
+* [Julia Tutorial on Youtube](https://youtu.be/sE67bP2PnOo) (I *strongly* recommend watching this video)
 * [Julia Data Science Basic Full Course](https://youtu.be/lwj-1mclq0U)
 
 ## Installation
