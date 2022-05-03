@@ -20,3 +20,7 @@ Julia files are specified with the `.jl` file extension. To compile and execute 
 julia [filename]
 ``` 
 > *Note*: if file is not in current working directory you must include the relative path
+Passing in command line arguments can be achieved just as easily:
+```
+julia [filename] arg1 arg2 ...
+``` 
