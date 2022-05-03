@@ -2,7 +2,7 @@
 Welcome to the VDisp wiki! For more information, checkout the project [README](https://github.com/smiths/vdisp/blob/main/README.md) or continue reading our [introduction to VDisp](https://github.com/smiths/vdisp/wiki#what-is-vdisp) below.
 
 ## Table of Contents
-* [Getting Started with Disp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
+* [Getting Started with VDisp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
 * [What is Geotechnical Engineering](https://github.com/smiths/vdisp/wiki#what-is-geotechnical-engineering)
 * [What is VDisp](https://github.com/smiths/vdisp/wiki#what-is-vdisp)
 * [Issues we would like to return to](https://github.com/smiths/vdisp/wiki#issues-we-would-like-to-return-to)
