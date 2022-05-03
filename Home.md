@@ -28,6 +28,10 @@ The installation process is fairly simple. Download links can be found on the Ju
 ### Confirm Your Installation was successful
 Enter the `julia` command into your terminal. If your installation was successful, you should be in the Julia terminal with no errors occuring.
 
+### Setup VSCode
+Visual Studio Code is a very powerful editor that can be used for Julia development as well. You can download VS Code [here](https://code.visualstudio.com/download). You will need an extension for Julia syntax highlighting. I recommend the `Julia` extension, that can be found [here](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia).
+
+
 ### Running your First Simulation Using VDisp
 TODO
 
