@@ -14,6 +14,7 @@ Why bother learning a whole new programming language when you are already very c
 * [Strings and Chars](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#strings-and-chars)
 * [Functions](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#functions)
 * [Modules](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#modules)
+* [Documentation](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#documentation)
 * [More Advanced Topics](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#more-advanced-topics)
 
 ## Great Resources
@@ -62,6 +63,9 @@ You may explicitly type functions. For example, `function f(x, y)::Int64`. You m
 
 ## Modules
 Modules are used to organize your Julia code into separate units. Each module has a name, and defines its own *exports* and *imports*. *Exports* are what other modules that use this module can call. They are specified with the `export` keyword. *Imports* are all the modules being imported and used in this module. There are two keywords for importing other modules, `using` and `import`. To read about the differences of those two keywords, or any other info on modules in Julia, follow [this link](https://docs.julialang.org/en/v1/manual/modules/).
+
+## Documentation
+Julia provides developers with built-in support for documenting functions, types and other objects. Any string appearing right before(no empty line between) and object will be interpreted as a *docstring*. These documentations are interpreted as markdown text through the `Markdown` standard library (see [here](https://docs.julialang.org/en/v1/stdlib/Markdown/#markdown_stdlib) for documentation). For more info on how to document your code and how to access your documentation, check out the [Julia Documentation Page](https://docs.julialang.org/en/v1/manual/documentation/).
 
 ## More Advanced Topics
 After having reviewed the fundamentals of Julia, and familiarizing yourself with its similarities and differences to languages you already know, you are ready to step into more advanced topics like Julia's [Multi-Threading capabilities](https://docs.julialang.org/en/v1/manual/multi-threading/) or [Networking](https://docs.julialang.org/en/v1/manual/networking-and-streams/). The [Getting Started Guide](https://docs.julialang.org/en/v1/manual/getting-started/) breaks down the learning of Julia into different topics, and is the best resource for studying these advanced topics in-depth.
