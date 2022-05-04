@@ -6,15 +6,15 @@ Julia is a dynamic, high-level programming language. While it was designed to de
 Why bother learning a whole new programming language when you are already very comfortable with Python? This is a question I was asking myself prior to beginning this project. I knew Python had a much larger community, more 3rd party libraries, more support, more tutorials - the list goes on. I was ready to completely rule out the use of Julia. After some thorough research, I found out that Julia is a much faster language thanks to its *JIT* compilation. It has great built in functions for linear algebra - no need to import numpy! - and makes great use of available resources like multiple cores. The key point of deciding on using Julia however was its ability to call on subroutines from other languages including `FORTRAN`, `C` and `Python`!
 
 ## Table of Contents
-* [Great Resources]()
-* [Installation]()
-* [Execution]()
-* [Variables]()
-* [Arithmetic]()
-* [Strings and Chars]()
-* [Functions]()
-* [Modules]()
-* [More Advanced Topics]()
+* [Great Resources](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#great-resources)
+* [Installation](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#installation)
+* [Execution](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#execution)
+* [Variables](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#variables)
+* [Arithmetic](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#arithmetic)
+* [Strings and Chars](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#strings-and-chars)
+* [Functions](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#functions)
+* [Modules](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#modules)
+* [More Advanced Topics](https://github.com/smiths/vdisp/wiki/Getting-Started-with-Julia#more-advanced-topics)
 
 ## Great Resources
 Learning a new programming language can be tricky, but the following are great resources to aid in your process of learning Julia.
