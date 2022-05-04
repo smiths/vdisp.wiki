@@ -51,3 +51,9 @@ f(x,y)=x+y
 The first is the conventional way, using the `function` keyword, and the second is a more compact form. Interestingly, function names can be any unicode character. `∑(x,y) = x + y` is valid syntax.
 
 You may explicitly type functions. For example, `function f(x, y)::Int64`. You may also explicitly type parameters. For example, `function f(x::Int64, y::Int64)`.  Anonymous functions are also possible through Lambda expressions, like `x -> x^2 + 2x - 1` - most commonly used when other functions take in functions as input (Julia has functional programming capabilities!). Arguments can be given default values and can be named just like in Python. Read more about the details of functions in Julia [here](https://docs.julialang.org/en/v1/manual/functions).
+
+## Modules
+Modules are used to organize your Julia code into separate units. Each module has a name, and defines its own *exports* and *imports*. *Exports* are what other modules that use this module can call. They are specified with the `export` keyword. *Imports* are all the modules being imported and used in this module. There are two keywords for importing other modules, `using` and `import`. To read about the differences of those two keywords, or any other info on modules in Julia, follow [this link](https://docs.julialang.org/en/v1/manual/modules/).
+
+## More Advanced Topics
+After having reviewed the fundamentals of Julia, and familiarizing yourself with its similarities and differences to languages you already know, you are ready to step into more advanced topics like Julia's [Multi-Threading capabilities](https://docs.julialang.org/en/v1/manual/multi-threading/) or [Networking](https://docs.julialang.org/en/v1/manual/networking-and-streams/). The [Getting Started Guide](https://docs.julialang.org/en/v1/manual/getting-started/) breaks down the learning of Julia into different topics, and is the best resource for studying these advanced topics in-depth.
