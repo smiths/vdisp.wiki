@@ -29,7 +29,7 @@ The installation process is fairly simple. Download links can be found on the Ju
 Enter the `julia` command into your terminal. If your installation was successful, you should be in the Julia terminal with no errors occuring.
 
 ### Setup VSCode
-Visual Studio Code is a very powerful editor that can be used for Julia development as well. You can download VS Code [here](https://code.visualstudio.com/download). You will need an extension for Julia syntax highlighting. I recommend the `Julia` extension, that can be found [here](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia).
+Visual Studio Code is a very powerful editor that can be used for Julia development as well. You can download VS Code [here](https://code.visualstudio.com/download). You will need an extension for Julia syntax highlighting. I recommend the `Julia` extension, that can be found [here](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia). The Julia language and its built in [package manager](https://docs.julialang.org/en/v1/stdlib/Pkg/) make use of a certain type of file called a [TOML](https://toml.io/en/) (Tom's Obvious Minimal Language). Read more about how Julia uses these TOML files in our [README](https://github.com/smiths/vdisp/blob/main/README.md) file. I would recommend you install [this](https://marketplace.visualstudio.com/items?itemName=be5invis.toml) VSCode extension for TOML syntax highlighting.
 
 
 ### Running your First Simulation Using VDisp
