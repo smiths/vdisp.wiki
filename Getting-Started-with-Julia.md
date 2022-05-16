@@ -22,6 +22,7 @@ Learning a new programming language can be tricky, but the following are great r
 * [Official Julia Getting Started Guide](https://docs.julialang.org/en/v1/manual/getting-started/)
 * [Julia Tutorial on Youtube](https://youtu.be/sE67bP2PnOo) (I *strongly* recommend watching this video)
 * [Julia Data Science Basic Full Course](https://youtu.be/lwj-1mclq0U)
+* [Julia Inheritance](https://youtu.be/nkSuEkmsB28)
 
 ## Installation
 Detailed installation instructions can be found on the [wiki homepage](https://github.com/smiths/vdisp/wiki#getting-started-with-vdisp). To confirm the installation has completed successfully, execute the `julia` command in your terminal. You should now have access to the julia terminal.
