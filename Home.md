@@ -24,6 +24,32 @@ For systems with the `make` tool installed, the `Makefile` contained in the home
 
 > Note: The first time running VDisp will take longer than normal to execute
 
+#### Windows
+
+For systems that don't have the `make` tool, the following commands can be executed in place of the `make precompile`, `make` and `make debug` rules
+
+Precompile: 
+
+```
+julia -e "using Pkg; Pkg.activate(\"docs\"); Pkg.instantiate()"
+julia -e "using Pkg; Pkg.activate(\".\"); Pkg.instantiate()"
+```
+
+> Note: For developers who have added new packages and want to precompile again, make sure all `Manifest.toml` files are deleted from directories `vdisp/` and `vdisp/docs` before executing these commands.
+
+Run:
+
+```
+julia --project=@. src/vdisp.jl "run"
+```
+
+> Note: The `--project` flag specifies which directory to search for the `Project.toml` file. Enter relative path to directory `vdisp/` after the "@" symbol (in the command above, it was assumed the command will be executed from the `vdisp/` directory itself, thus the relative path was "."). The next argument is the Julia file to execute. Enter relative path to `vdisp/src/vdisp.jl`. Finally, there must be one command line argument given. For normal execution, any string can be given as input (to make it clear, example uses "run"). To run in debug mode, use "debug" instead (see below)
+
+Debug:
+```
+julia --project=@. src/vdisp.jl "debug"
+``` 
+
 ### Testing VDisp
 
 run `make test`
