@@ -25,7 +25,35 @@ Learning a new programming language can be tricky, but the following are great r
 * [Julia Inheritance](https://youtu.be/nkSuEkmsB28)
 
 ## Installation
-Detailed installation instructions can be found on the [wiki homepage](https://github.com/smiths/vdisp/wiki#getting-started-with-vdisp). To confirm the installation has completed successfully, execute the `julia` command in your terminal. You should now have access to the julia terminal.
+Detailed installation instructions can be found on the [wiki homepage](https://github.com/smiths/vdisp/wiki#getting-started-with-vdisp).
+
+### Terminal
+
+#### Mac
+
+If you are on Mac and have `Homebrew`, you can simply enter the following command into your terminal:
+
+```
+brew install julia
+```
+
+> *Note*: There are *a lot* of dependencies
+
+#### Linux
+
+If you are on Linux, you can simply enter the following command into your terminal:
+
+```
+sudo apt-get install julia
+```
+
+### Official Binaries
+
+The installation process is fairly simple. Download links can be found on the Julia [website](https://julialang.org/downloads/) with stable releases being available for all major operating systems and architectures. Make sure to *add Julia to PATH* - instructions for each OS found [here](https://julialang.org/downloads/platform/).
+
+### Confirm Your Installation was successful
+
+Enter the `julia` command into your terminal. If your installation was successful, you should be in the Julia terminal with no errors occuring.
 
 ## Execution
 Julia files are specified with the `.jl` file extension. To compile and execute a Julia file, type the following in the command line:
