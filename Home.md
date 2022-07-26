@@ -55,10 +55,17 @@ julia --project=@. src/vdisp.jl "debug"
 run `make test`
 
 ## What is Geotechnical Engineering
+
 Geotechnical engineering is the study of soil behaviour under load force or soil-water interactions. For further readings, navigate to `vdisp/Resources` or follow [this link](https://github.com/smiths/vdisp/tree/main/Resources).
 
 ## What is VDisp
-VDisp is a software used to simulate 1D settlement ... TODO
+
+VDisp (Vertical Displacement) is a software used for one-dimensional soil settlement analysis. It is meant to replace the need for hours of hand calculations (which have high potential for error) by providing a user-friendly graphical interface to input values into. This software calculates one-dimensional settlement using approximations and assumptions typical to an undergraduate geotechnical engineering course. For more information on what calculations are made in the back-end, see [here] (<- ADD LINK TO DOCS LATER). The software then provides useful visualizations aimed at providing a quick outlook on whether or not the foundation will be displaced by an acceptable amount. The software is mainly meant to be used by students looking to get a better insight on the effects of the many inputs on the settlement of the soil profile. By providing an easy to use interface, equipped with the option to autofill from input files, students can slightly tweak certain input parameters and quickly view the change in output.
 
 ## Issues we would like to return to
-TODO
+
+The issue-tracker provides a good outlook on what features are yet to be implemented, and what bugs may currently be present. Here is a quick list of features we would like to implement in the future:
+
+- Interactive graphs
+- 2D analysis
+- Different types of visualization
