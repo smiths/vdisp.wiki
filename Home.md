@@ -22,7 +22,7 @@ Visual Studio Code is a very powerful editor that can be used for Julia developm
 
 For systems with the `make` tool installed, the `Makefile` contained in the home directory makes program execution very simple. For first-time setup, run `make precompile`. This will set up the Julia dependencies required to run VDisp on your system. Now you can execute `make` or `make run` to run VDisp. There is also a `make debug` rule, which provides more info in the terminal.
 
-> Note: The first time running VDisp will take longer than normal to execute
+> Note: It will take long to precompile and the first time running VDisp will take longer than normal to execute
 
 #### Windows
 
