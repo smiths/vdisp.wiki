@@ -51,12 +51,12 @@ julia --project=@. src/vdisp.jl "debug"
 
 run `make test`
 
+### Setup VSCode (for future developers and possible contributors)
+Visual Studio Code is a very powerful editor that can be used for Julia development as well. You can download VS Code [here](https://code.visualstudio.com/download). You will need an extension for Julia syntax highlighting. I recommend the `Julia` extension, that can be found [here](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia). The Julia language and its built in [package manager](https://docs.julialang.org/en/v1/stdlib/Pkg/) make use of a certain type of file called a [TOML](https://toml.io/en/) (Tom's Obvious Minimal Language). Read more about how Julia uses these TOML files in our [README](https://github.com/smiths/vdisp/blob/main/README.md) file. I would recommend you install [this](https://marketplace.visualstudio.com/items?itemName=be5invis.toml) VSCode extension for TOML syntax highlighting.
+
 ## What is Geotechnical Engineering
 
 Geotechnical engineering is the study of soil behaviour under load force or soil-water interactions. For further readings, navigate to `vdisp/Resources` or follow [this link](https://github.com/smiths/vdisp/tree/main/Resources).
-
-### Setup VSCode (for future developers and possible contributors)
-Visual Studio Code is a very powerful editor that can be used for Julia development as well. You can download VS Code [here](https://code.visualstudio.com/download). You will need an extension for Julia syntax highlighting. I recommend the `Julia` extension, that can be found [here](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia). The Julia language and its built in [package manager](https://docs.julialang.org/en/v1/stdlib/Pkg/) make use of a certain type of file called a [TOML](https://toml.io/en/) (Tom's Obvious Minimal Language). Read more about how Julia uses these TOML files in our [README](https://github.com/smiths/vdisp/blob/main/README.md) file. I would recommend you install [this](https://marketplace.visualstudio.com/items?itemName=be5invis.toml) VSCode extension for TOML syntax highlighting.
 
 ## What is VDisp
 
