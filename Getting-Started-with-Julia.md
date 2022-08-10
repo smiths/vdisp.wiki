@@ -25,7 +25,6 @@ Learning a new programming language can be tricky, but the following are great r
 * [Julia Inheritance](https://youtu.be/nkSuEkmsB28)
 
 ## Installation
-Detailed installation instructions can be found on the [wiki homepage](https://github.com/smiths/vdisp/wiki#getting-started-with-vdisp).
 
 ### Terminal
 
